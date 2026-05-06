@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #181621;
+    color: white;
+    margin: 0;
+}
+
+/* JMXJAKJDK OKXJDOIJM[xlkd jxmjo,djfoie]jqmh mqjxoipjqjo,  */
+
+.parent{
+    position: relative;
+}
+.back-imag1{
+    width: 100%;
+    
+    position: absolute;
+    z-index: -1;
+}
+.navbar{
+    position: relative;
+    z-index: 2;
+}
+.msp-img{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.navbar ul{
+    /* background-color: rgb(56, 34, 7); */
+    position: relative;
+    list-style: none;
+    /* z-index: 2; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    
+
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+
+}
+.links{
+display: flex;
+gap: 40px;
+margin-left: 550px;
+/* transition: .5s; */
+}
+.links li a:hover{
+    color: blue;
+    text-shadow: 5px;
+    text-decoration:underline;
+    transition: .1s; 
+}
+
+.contant-1{
+    position: relative;
+    z-index: 2;
+    /* display: flex;
+    justify-content: center; */
+    margin-top: 100px;
+
+}
+.f-paragraph{
+    display: flex;
+    justify-content: center;
+    /* margin-top: -10px; */
+    font-size: x-large;
+}
+div .text-asu{
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+}
+div .text2{
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    margin-top: -18px;
+    
+}
+.button-1 button{
+    background-color: #01A3F1 ;
+    border-radius: 10px;
+    width: 114px;
+    height: 31px;
+    margin-left: 45%;
+    margin-top: 39px;
+}
+.button-1 button:hover{
+    background-color: #006ca2;
+    /* text-decoration: wavy; */
+    text-shadow: 0 0 5px #0062ff;
+}
+
+
+
+/* mxijdjdd[oiuiwejcmkmOIJC] OIQUMXD;LKDOI[E  UFOJKCNKLJCJCC */
+
+
+
+.div-2-media{
+    display: flex;
+    justify-content: center;
+    background-color: #060509;
+    margin-top: 122px;
+    width: 100%;
+    height: 180px;
+    padding: 20px;
+    gap: 30px;
+}
+.div-2-media i{
+    color: #0062ff;
+    font-size: 25px;
+
+}
+.div-2-media h2{
+    font-style: bold;
+}
+.facebook{
+    width: 250px;
+    height: 100px;
+    text-align: center;
+}
+.twitter{
+    width: 250px;
+    height: 100px;
+    text-align: center; 
+}
+.linkedin{
+    width: 250px;
+    height: 100px;
+    text-align: center;
+}
+.instgram{
+    width: 250px;
+    height: 100px;
+    text-align: center;
+}
+.text-divs{
+    color: #384145;
+}
+
+
+/* sffffvgbgbab     OIQWJDOIEJOJ QOJWJVIVJVVOIVJUFOQKLa */
+
+.AboutAs{
+    padding: 15px;
+}
+.contant-div3{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.buttons3{
+    display: flex;
+    justify-content: center;
+}
+.buttons3 p{
+    /* background-color: #01A3F1; */
+    
+    border-radius: 5px;
+    color: #384145;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 15px;
+    background-color: none;
+    padding: 20px;
+
+}
+.buttons3 p:hover{
+    width: 120px;
+    height: 20px;
+    background-color: #01A3F1;
+    color: white;
+    transition: 1s;
+    text-align: center;
+    
+}
+
+div .p-3{
+    display: flex;
+    justify-content: center;
+    color: #384145;
+    padding: 30px;
+    text-align: center;
+    width: 800px;
+    margin-left: 230px;
+}
+
+.divs{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    /* margin-top: 20px; */
+}
+.divs i{
+    color: #0062ff;
+    font-size: 20px;
+}
+
+
+/* ojixmeoiqdk poqie,poexkopi s,qieopriu0,q9urmjxoiiri rusou,rxrpoi */
+
+
+.last-div{
+    background-color: #060509;
+    width: 100%;
+    height: 100px;
+    padding: 20px 0;
+}
+.text-final{
+    text-align: center;
+    font-size: 30px;
+}
+.final-text{
+    width: 100%;
+    color: #384145;
+    text-align: center;
+}
+
+
+
+
